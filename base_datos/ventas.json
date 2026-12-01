@@ -1,0 +1,35 @@
+[
+    {
+        "Id": "V-0001",
+        "Estado de la venta": "CANCELADA",
+        "Id vehículo": "A-0003",
+        "Id cliente": "C-0001",
+        "Id vendedor": "VD-0001",
+        "Fecha de venta": "14/07/2026",
+        "Precio de venta": 350000.0,
+        "Forma de pago": "FINANCIADO",
+        "Estado del pago": "PENDIENTE"
+    },
+    {
+        "Id": "V-0002",
+        "Estado de la venta": "ACTIVA",
+        "Id vehículo": "A-0005",
+        "Id cliente": "C-0002",
+        "Id vendedor": "VD-0001",
+        "Fecha de venta": "14/07/2026",
+        "Precio de venta": 650000.0,
+        "Forma de pago": "CONTADO",
+        "Estado del pago": "COBRADO"
+    },
+    {
+        "Id": "V-0003",
+        "Estado de la venta": "ACTIVA",
+        "Id vehículo": "A-0004",
+        "Id cliente": "C-0003",
+        "Id vendedor": "VD-0001",
+        "Fecha de venta": "31/07/2026",
+        "Precio de venta": 400000.0,
+        "Forma de pago": "CONTADO",
+        "Estado del pago": "COBRADO"
+    }
+]

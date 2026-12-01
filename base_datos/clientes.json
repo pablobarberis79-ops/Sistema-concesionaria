@@ -1,0 +1,61 @@
+[
+    {
+        "Id": "C-0001",
+        "Dni": 28456789,
+        "Nombre": "CARLOS JOSÉ",
+        "Apellido": "PEREZ",
+        "Teléfono": 1145617894,
+        "e-mail": "carlosjoseperez@gmail.com",
+        "Localidad": "LANUS",
+        "Qué está buscando": "utilitario",
+        "Compra o reserva": [
+            {
+                "Id reserva": "R-0002",
+                "Id auto": "A-0003"
+            }
+        ]
+    },
+    {
+        "Id": "C-0002",
+        "Dni": 32479997,
+        "Nombre": "LARA",
+        "Apellido": "CROFT",
+        "Teléfono": 1147989944,
+        "e-mail": "laracroft@gmail.com",
+        "Localidad": "TEMPERLEY",
+        "Qué está buscando": "camioneta 4x4",
+        "Compra o reserva": [
+            {
+                "Id venta": "V-0002",
+                "Id auto": "A-0005"
+            }
+        ]
+    },
+    {
+        "Id": "C-0003",
+        "Dni": 27489479,
+        "Nombre": "DIANA",
+        "Apellido": "PRINCE",
+        "Teléfono": 1179451234,
+        "e-mail": "dianaprince@gmail.com",
+        "Localidad": "THERMISCIRA",
+        "Qué está buscando": "deportivo",
+        "Compra o reserva": [
+            {
+                "Id venta": "V-0003",
+                "Id auto": "A-0004"
+            }
+        ]
+    },
+    {
+        "Id": "C-0004",
+        "Dni": 40123456,
+        "Nombre": "RAÚL JOSÉ",
+        "Apellido": "PEREZ",
+        "Teléfono": 1145674561,
+        "e-mail": null,
+        "Localidad": "AVELLANEDA",
+        "Qué está buscando": "algo barato",
+        "Compra o reserva": []
+    }
+]

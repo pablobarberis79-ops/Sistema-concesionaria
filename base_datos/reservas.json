@@ -1,0 +1,32 @@
+[
+    {
+        "Id": "R-0001",
+        "Id vehículo": "A-0002",
+        "Id cliente": "C-0004",
+        "Id vendedor": "VD-0002",
+        "Fecha de reserva": "30/07/2026",
+        "Monto de seña": 70000.0,
+        "Fecha límite": "31/12/2026",
+        "Estado de la reserva": "CANCELADA"
+    },
+    {
+        "Id": "R-0002",
+        "Id vehículo": "A-0003",
+        "Id cliente": "C-0001",
+        "Id vendedor": "VD-0002",
+        "Fecha de reserva": "30/07/2026",
+        "Monto de seña": 150000.0,
+        "Fecha límite": "30/11/2026",
+        "Estado de la reserva": "ACTIVA"
+    },
+    {
+        "Id": "R-0003",
+        "Id vehículo": "A-0004",
+        "Id cliente": "C-0003",
+        "Id vendedor": "VD-0001",
+        "Fecha de reserva": "30/07/2026",
+        "Monto de seña": 150000.0,
+        "Fecha límite": "30/10/2026",
+        "Estado de la reserva": "CONCRETADA"
+    }
+]

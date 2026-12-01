@@ -1,0 +1,46 @@
+[
+    {
+        "Id": "VD-0001",
+        "Dni": 27497456,
+        "Nombre": "EZIO",
+        "Apellido": "AUDITORE",
+        "Teléfono": 1147894562,
+        "e-mail": "ezioassassin@gmail.com",
+        "Porcentaje": 10,
+        "Fecha ingreso": "10/07/2026",
+        "Estado": "ACTIVO",
+        "Ventas realizadas": [
+            {
+                "Id venta": "V-0002",
+                "Comision": 65000.0
+            },
+            {
+                "Id reserva": "R-0003",
+                "Comision": 0
+            },
+            {
+                "Id venta": "V-0003",
+                "Comision": 40000.0
+            }
+        ],
+        "Monto comisiones": 105000.0
+    },
+    {
+        "Id": "VD-0002",
+        "Dni": 25489654,
+        "Nombre": "RAUL",
+        "Apellido": "SINAGRA",
+        "Teléfono": 1145641564,
+        "e-mail": "raulsinagra@gmail.com",
+        "Porcentaje": 2,
+        "Fecha ingreso": "24/06/2026",
+        "Estado": "ACTIVO",
+        "Ventas realizadas": [
+            {
+                "Id reserva": "R-0002",
+                "Comision": 0
+            }
+        ],
+        "Monto comisiones": 0
+    }
+]

@@ -1,0 +1,79 @@
+[
+    {
+        "Id": "A-0001",
+        "Patente": "SIA 507",
+        "Marca": "FORD",
+        "Modelo": "ESCORT",
+        "Año": 1994,
+        "Kilómetros": 127000,
+        "Precio de venta": 500000.0,
+        "Estado": "RESERVADO",
+        "Fecha ingreso stock": "25/05/2026"
+    },
+    {
+        "Id": "A-0002",
+        "Patente": "RED 890",
+        "Marca": "FIAT",
+        "Modelo": "128",
+        "Año": 1979,
+        "Kilómetros": 270000,
+        "Precio de venta": 300000.0,
+        "Estado": "DISPONIBLE",
+        "Fecha ingreso stock": "24/05/2026"
+    },
+    {
+        "Id": "A-0003",
+        "Patente": "FJO 765",
+        "Marca": "RENAULT",
+        "Modelo": "KANGOO",
+        "Año": 2006,
+        "Kilómetros": 370000,
+        "Precio de venta": 350000.0,
+        "Estado": "RESERVADO",
+        "Fecha ingreso stock": "27/05/2026"
+    },
+    {
+        "Id": "A-0004",
+        "Patente": "FRE 789",
+        "Marca": "FORD",
+        "Modelo": "RANGER",
+        "Año": 2006,
+        "Kilómetros": 300000,
+        "Precio de venta": 400000.0,
+        "Estado": "VENDIDO",
+        "Fecha ingreso stock": "28/04/2026"
+    },
+    {
+        "Id": "A-0005",
+        "Patente": "AA 974 CD",
+        "Marca": "FORD",
+        "Modelo": "RANGER",
+        "Año": 2017,
+        "Kilómetros": 150000,
+        "Precio de venta": 700000.0,
+        "Estado": "VENDIDO",
+        "Fecha ingreso stock": "27/04/2026"
+    },
+    {
+        "Id": "A-0006",
+        "Patente": "GTR 876",
+        "Marca": "RENAULT",
+        "Modelo": "CLIO",
+        "Año": 2009,
+        "Kilómetros": 125000,
+        "Precio de venta": 400000.0,
+        "Estado": "DISPONIBLE",
+        "Fecha ingreso stock": "25/06/2026"
+    },
+    {
+        "Id": "A-0007",
+        "Patente": "AA GRE AB",
+        "Marca": "RENAULT",
+        "Modelo": "SANDERO",
+        "Año": 2017,
+        "Kilómetros": 101000,
+        "Precio de venta": 321000.0,
+        "Estado": "DISPONIBLE",
+        "Fecha ingreso stock": "11/07/2026"
+    }
+]

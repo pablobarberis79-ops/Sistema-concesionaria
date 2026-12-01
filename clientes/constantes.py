@@ -1,0 +1,8 @@
+NOMBRE = 'Nombre'
+APELLIDO = 'Apellido'
+DNI = 'Dni'
+EMAIL = 'e-mail'
+TELEFONO = 'Teléfono'
+LOCALIDAD = 'Localidad'
+BUSQUEDA = 'Qué está buscando'
+COMPRA_RESERVA = 'Compra o reserva'
